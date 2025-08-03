@@ -23,16 +23,8 @@ A simple machine learning project to predict whether a person is likely to have 
 1. Clone the repo:
 git clone https://github.com/chetan-kochar/Diabetes-Prediction-ML-Model.git
 cd Diabetes-Prediction-ML-Model
-
-markdown
-Copy
-Edit
 2. Install required libraries:
 pip install -r requirements.txt
-
-yaml
-Copy
-Edit
 3. Run the notebook:
 Open `Diabetes_Prediction.ipynb` in Jupyter Notebook or VS Code.
 
